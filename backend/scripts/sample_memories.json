@@ -1,0 +1,22 @@
+[
+  {
+    "content": "User prefers concise technical answers with architecture diagrams.",
+    "context_tags": ["preferences", "communication", "engineering"]
+  },
+  {
+    "content": "Project codename is Helios and it targets healthcare workflow automation.",
+    "context_tags": ["project", "healthcare", "domain"]
+  },
+  {
+    "content": "Q3 objective is reducing API latency below 180ms p95.",
+    "context_tags": ["performance", "goals", "q3"]
+  },
+  {
+    "content": "Security review flagged missing rate-limits on retrieval endpoints.",
+    "context_tags": ["security", "risks", "api"]
+  },
+  {
+    "content": "Team decided to use event-driven ingestion for memory updates.",
+    "context_tags": ["architecture", "events", "backend"]
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "memories": [
+    {
+      "content": "The user is building a patent-focused context memory engine.",
+      "context_tags": ["product", "patent", "ai"]
+    },
+    {
+      "content": "Adaptive forgetting should preserve highly reused memories longer.",
+      "context_tags": ["memory", "decay", "strategy"]
+    }
+  ]
+}
